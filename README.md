@@ -2,7 +2,14 @@
 
 CoD 4 DR files and extras.
 
-## Releases
+## Map Releases
 
-Download the latest files from the
-[GitHub Releases page](https://github.com/skonafid/mp_dr_silenthill/releases).
+[Browse map releases](https://github.com/skonafid/mp_dr_silenthill/releases/tag/v1.0.0).
+
+## DR Tools
+
+[Browse DR Tools releases](https://github.com/skonafid/mp_dr_silenthill/releases/tag/dr-tools).
+
+## DR Extras
+
+[Browse DR Extras releases](https://github.com/skonafid/mp_dr_silenthill/releases/tag/dr-extras).
